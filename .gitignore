@@ -1,0 +1,17 @@
+.gomemory/
+
+# Local benchmark runs, logs, checkpoints, and virtual environments.
+benchmarks/results/
+
+# Local credentials and generated artifacts.
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite3
+*.db
+*.pem
+*.key
+*.py[cod]
+__pycache__/
+.DS_Store

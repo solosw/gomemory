@@ -1,0 +1,5 @@
+sources/
+data/
+results/
+__pycache__/
+*.pyc

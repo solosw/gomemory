@@ -1,0 +1,61 @@
+{
+  "datasets": [
+    {
+      "name": "LoCoMo-10",
+      "status": "downloaded_and_prepared",
+      "source_repository": "https://github.com/snap-research/LoCoMo",
+      "source_revision": "3eb6f2c585f5e1699204e3c3bdf7adc5c28cb376",
+      "source_file": "data/locomo10.json",
+      "source_bytes": 2805274,
+      "source_sha256": "79fa87e90f04081343b8c8debecb80a9a6842b76a7aa537dc9fdf651ea698ff4",
+      "license": "CC-BY-NC-4.0",
+      "conversations": 10,
+      "sessions": 272,
+      "turns": 5882,
+      "questions": 1986,
+      "default_questions": 1540,
+      "categories": {
+        "1": {
+          "name": "multi-hop",
+          "questions": 282
+        },
+        "2": {
+          "name": "temporal",
+          "questions": 321
+        },
+        "3": {
+          "name": "open-domain",
+          "questions": 96
+        },
+        "4": {
+          "name": "single-hop",
+          "questions": 841
+        },
+        "5": {
+          "name": "adversarial",
+          "questions": 446
+        }
+      },
+      "prepared_files": [
+        "data/locomo.corpus.jsonl",
+        "data/locomo.questions.jsonl",
+        "data/locomo.manifest.json"
+      ]
+    },
+    {
+      "name": "LongMemEval cleaned S",
+      "status": "planned_not_downloaded",
+      "source_repository": "https://github.com/xiaowu0162/LongMemEval",
+      "dataset_card": "https://huggingface.co/datasets/xiaowu0162/longmemeval-cleaned",
+      "source_file": "longmemeval_s_cleaned.json",
+      "questions": 500,
+      "purpose": "knowledge updates, temporal/multi-session reasoning and abstention; pin a dataset revision before running"
+    }
+  ],
+  "reference_evaluator": {
+    "source_repository": "https://github.com/mem0ai/memory-benchmarks",
+    "source_revision": "4b61c5d31b9c668a12b4f5e78064248a02c82d2b",
+    "local_path": "sources/memory-benchmarks",
+    "status": "source_only_not_executed"
+  }
+}
